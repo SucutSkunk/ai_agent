@@ -1,0 +1,5 @@
+# 줄바꿈을 LF로 통일 (Windows의 core.autocrlf 경고 방지)
+* text=auto eol=lf
+
+# 바이너리 파일
+*.sqlite binary
