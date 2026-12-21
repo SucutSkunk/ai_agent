@@ -16,3 +16,7 @@
 - [1강: MCP의 개념과 구조](03_mcp/02_lec1_mcp_concept.md)
 - [2강: MCP를 활용한 외부 도구 연동](03_mcp/03_lec2_mcp_tools.md)
 - [복습자료] [MCP와 외부 도구 연동](03_mcp/04_review_mcp_tools.md)
+
+## 4장: 데이터 분석 자동화 Agent 구현
+- [1강: 단일 Agent 기반 업무 자동화](04_data_analysis_agent/01_lec1_single_agent_automation.md)
+- [2강: Agent 실행 결과 검증과 개선](04_data_analysis_agent/02_lec2_agent_result_validation.md)
