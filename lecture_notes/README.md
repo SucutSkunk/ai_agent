@@ -19,5 +19,7 @@
 
 ## 4장: 데이터 분석 자동화 Agent 구현
 - [참고자료] [LLM 오케스트레이션](04_data_analysis_agent/01_ref_llm_orchestration.md)
-- [1강: 단일 Agent 기반 업무 자동화](04_data_analysis_agent/02_lec1_single_agent_automation.md)
-- [2강: Agent 실행 결과 검증과 개선](04_data_analysis_agent/03_lec2_agent_result_validation.md)
+- [참고자료] [비동기식 프로그래밍과 데코레이터](04_data_analysis_agent/02_ref_async_decorator.md)
+- [1강: 단일 Agent 기반 업무 자동화](04_data_analysis_agent/03_lec1_single_agent_automation.md)
+- [2강: Agent 실행 결과 검증과 개선](04_data_analysis_agent/04_lec2_agent_result_validation.md)
+- [복습자료] [LLM 오케스트레이션과 단일 Agent](04_data_analysis_agent/05_review_llm_orchestration_single_agent.md)

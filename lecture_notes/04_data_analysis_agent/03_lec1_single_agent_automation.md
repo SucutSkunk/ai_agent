@@ -3091,7 +3091,7 @@ Agent의 도구 호출과 결과를 파일이나 데이터베이스에 저장하
 
 기본적인 단일 Agent를 완성하고, 실제 실행 결과에서 발생한 문제를 확인한 뒤 필요한 기능을 단계적으로 추가하는 것이 적절합니다.
 
-이번 강의에서 구현한 Agent는 이후 [4장 2강. Agent 실행 결과 검증과 개선](03_lec2_agent_result_validation.md)에서 평가하고 개선할 대상이 됩니다.
+이번 강의에서 구현한 Agent는 이후 [4장 2강. Agent 실행 결과 검증과 개선](04_lec2_agent_result_validation.md)에서 평가하고 개선할 대상이 됩니다.
 
 > ✏️ **[보충]** ①의 데이터 소스 확장은 3장에서 배운 MCP로도 할 수 있습니다. `read_validated_sales()`의 `pd.read_csv(path)` 자리를 3장 2강 2절의 Filesystem MCP Server 조회로 바꾸면 되고, 나머지 Agent Loop는 그대로 둘 수 있습니다. 데이터 조회 방식과 Agent의 판단 구조가 분리되어 있기 때문입니다.
 
