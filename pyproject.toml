@@ -10,4 +10,5 @@ dependencies = [
     "pandas>=3.1.2",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
 ]
